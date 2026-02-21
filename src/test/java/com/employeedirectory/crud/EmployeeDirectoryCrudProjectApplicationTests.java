@@ -1,0 +1,13 @@
+package com.employeedirectory.crud;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class EmployeeDirectoryCrudProjectApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
